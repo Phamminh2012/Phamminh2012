@@ -36,6 +36,7 @@ A fine-tuned NLP system using **DistilBERT** to extract and normalize IT skills 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-## Profile
+## Profiles
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pham_Minh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pham-minh-87399a206/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-minh120105-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/minh120105/)
